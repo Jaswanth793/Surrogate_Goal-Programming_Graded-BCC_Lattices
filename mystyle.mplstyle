@@ -1,0 +1,40 @@
+# Figure
+figure.figsize: 8.71,6.5325
+figure.dpi: 600
+
+# Fonts
+text.usetex: True
+font.family: serif
+font.size: 23
+text.latex.preamble: \usepackage{mathptmx}
+savefig.bbox: tight
+savefig.format: pdf
+
+# Axes
+axes.labelsize: 23
+axes.titlesize: 23
+axes.grid: True
+axes.spines.top: True
+axes.spines.right: True
+
+# Lines
+lines.linewidth: 2
+lines.markersize: 6
+
+# Grid
+grid.linestyle: -
+grid.alpha: 0.3
+
+# Legend
+legend.frameon: True
+legend.fontsize: 21
+legend.loc: upper right
+
+# Ticks
+xtick.labelsize: 23
+ytick.labelsize: 23
+
+# Label pads
+axes.labelpad: 12
+xtick.major.pad: 8 
+ytick.major.pad: 8
