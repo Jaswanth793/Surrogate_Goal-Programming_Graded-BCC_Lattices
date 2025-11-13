@@ -9,3 +9,5 @@ Additionally, a framework for generating FG-BCC lattices of a given porosity is 
 As a result, I achieved a 115% improvement in specific energy absorption, accompanied by a 36% reduction in initial peak stresses. This is accompanied by a 15% improvement in convective heat transfer efficiency and a 31% reduction in pressure drop across the lattice.
 
 Hence, the project was a success.
+
+![Figure](https://github.com/Jaswanth793/Surrogate_Goal-Programming_Graded-BCC_Lattices/blob/36bfe919fbdfb9f632937d94d44b1d3fe7dca135/FG-BCC.jpg)
